@@ -2,6 +2,13 @@
 
 All notable changes to this site. Versions follow semver (MAJOR.MINOR.PATCH).
 
+## [2.1.0] — 2026-12-21
+### Added
+- Six full Library essays (`essay-*.html`), linked from The Library and the homepage previews; added to the sitemap.
+- "Background & practice" section on About (education, book, WITHN, methods, location) from Bhavish's own public profiles.
+### Fixed
+- Homepage reading-time labels now match the essays.
+
 ## [2.0.0] — 2026-12-21
 ### Changed
 - Replaced the single-page "Transformational Coach & Therapist" site with the new multi-page WITHN Advisory site
