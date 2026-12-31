@@ -2,6 +2,10 @@
 
 All notable changes to this site. Versions follow semver (MAJOR.MINOR.PATCH).
 
+## [2.2.0] — 2026-12-31
+### Changed
+- The site's main address is now https://bhavishahuja.com (added `CNAME`). Canonical, Open Graph, Twitter, structured data and sitemap URLs updated to match.
+
 ## [2.1.0] — 2026-12-21
 ### Added
 - Six full Library essays (`essay-*.html`), linked from The Library and the homepage previews; added to the sitemap.
