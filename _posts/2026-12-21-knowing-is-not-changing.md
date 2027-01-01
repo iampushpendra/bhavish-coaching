@@ -1,15 +1,19 @@
 ---
-title: "Why knowing better doesn't always mean doing better"
-description: "Why understanding a pattern rarely ends it, and what has to happen between insight and real change."
-topic: Human behaviour
-date: 2026-12-21 17:00:00 +0530
-published: true
-lead: "Most of us are not short of information about how to live well. We are short of access to what we know in the moments that count."
-card_words: "KNOWING / ≠ / CHANGING"
+lead: >-
+  Most of us are not short of information about how to live well. We are short
+  of access to what we know in the moments that count.
+card_words: KNOWING / ≠ / CHANGING
 author: WITHN Advisory
 permalink: /essay-knowing-is-not-changing.html
+title: Why knowing better doesn't always mean doing better
+description: >-
+  Why understanding a pattern rarely ends it, and what has to happen between
+  insight and real change.
+topic: Human behaviour
+image: /assets/uploads/knowing-better-doing-better.png
+date: 2027-01-01
+published: true
 ---
-
 A person knows that overthinking exhausts them, and overthinks anyway. A manager knows that interrupting shuts their team down, and interrupts anyway. Someone knows a relationship is not good for them, and goes back. From the outside it looks like a failure of intelligence or willpower. From the inside it rarely feels like a choice at all.
 
 We tend to assume that once we understand something clearly, changing it should follow. If that were true, most self-help would work on the first reading. It does not, and the reason is worth taking seriously.
