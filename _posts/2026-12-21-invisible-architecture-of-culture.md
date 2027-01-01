@@ -1,15 +1,19 @@
 ---
-title: "The invisible architecture of organisational culture"
-description: "How assumptions, relationships and everyday responses shape the culture people actually experience."
-topic: Leadership
-date: 2026-12-21 12:00:00 +0530
-published: true
-lead: "Every organisation has two cultures: the one written on the wall, and the one people learn in their first month by watching what actually happens."
-card_words: "THE HUMAN / SYSTEM"
+lead: >-
+  Every organisation has two cultures: the one written on the wall, and the one
+  people learn in their first month by watching what actually happens.
+card_words: THE HUMAN / SYSTEM
 author: WITHN Advisory
 permalink: /essay-invisible-architecture-of-culture.html
+title: The invisible architecture of organisational culture
+description: >-
+  How assumptions, relationships and everyday responses shape the culture people
+  actually experience.
+topic: Leadership
+image: /assets/uploads/culture-built-by-repetition.png
+date: 2027-01-01
+published: true
 ---
-
 Values statements are usually sincere. Integrity, ownership, respect, innovation—few leaders would argue with any of them. Yet employees often describe a very different organisation from the one in the brochure. The difference is not usually hypocrisy. It is that culture is built less by what is declared than by what is repeated.
 
 ## Culture lives in small moments
