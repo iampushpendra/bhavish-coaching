@@ -2,6 +2,10 @@
 
 All notable changes to this site. Versions follow semver (MAJOR.MINOR.PATCH).
 
+## [2.3.1] — 2027-01-01
+### Fixed
+- `https://www.bhavishahuja.com` no longer shows a certificate warning: `www` now redirects through GoDaddy (DNS change only).
+
 ## [2.3.0] — 2027-01-01
 ### Added
 - Blog CMS: posts can be written and published at app.pagescms.org without touching code (`.pages.yml`, `BLOG-GUIDE.md`).

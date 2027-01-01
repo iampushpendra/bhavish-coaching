@@ -1,6 +1,6 @@
 # WITHN Advisory — Bhavish Ahuja
 
-Current version: **2.3.0** (2027-01-01)
+Current version: **2.3.1** (2027-01-01)
 
 Static website for Bhavish Ahuja / WITHN Advisory (human transformation & conscious leadership).
 Live at https://bhavishahuja.com/ via GitHub Pages (deploys on push to `main`).
@@ -12,7 +12,7 @@ Live at https://bhavishahuja.com/ via GitHub Pages (deploys on push to `main`).
 - `assets/` — CSS, JS, images, favicon
 
 ## Notes
-- Custom domain: `CNAME` file + GoDaddy DNS (Bhavish's account, delegate access). A records on `@` go to GitHub Pages, `www` is a CNAME to `iampushpendra.github.io`.
+- Custom domain: `CNAME` file + GoDaddy DNS (Bhavish's account, delegate access). A records on `@` go to GitHub Pages, `www` is a GoDaddy 301 forward to `https://bhavishahuja.com` (GitHub would not issue a certificate for it). `gowithn.com` and its `www` forward the same way.
 - Contact form posts to Formspree form `mojkoeev` (emails bhavishahuja@gmail.com).
 - `google846fa3a21a23b5fc.html` is the Google Search Console verification file — do not delete.
 - Blog: posts are Markdown files in `_posts/`, built by GitHub Pages' built-in Jekyll. The Library page, homepage previews, `sitemap.xml`, `feed.xml` and SEO tags update automatically.
