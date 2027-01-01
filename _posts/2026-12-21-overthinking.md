@@ -1,15 +1,18 @@
 ---
-title: "Overthinking is not always a thinking problem"
-description: "When repetitive thought becomes a response to uncertainty, emotion or the need for control—and why more thinking rarely ends it."
-topic: Psychology
-date: 2026-12-21 15:00:00 +0530
-published: true
-lead: "Overthinking feels like a problem of too many thoughts. Often it is something else wearing the clothes of thought."
-card_words: "THE INNER / NOISE"
+lead: >-
+  Overthinking feels like a problem of too many thoughts. Often it is something
+  else wearing the clothes of thought.
+card_words: THE INNER / NOISE
 author: WITHN Advisory
 permalink: /essay-overthinking.html
+title: Overthinking is not always a thinking problem
+description: >-
+  When repetitive thought becomes a response to uncertainty, emotion or the need
+  for control—and why more thinking rarely ends it.
+topic: Psychology
+date: 2027-01-01
+published: true
 ---
-
 People who overthink are often told to "stop thinking so much", as though the mind had a volume dial. Most have tried. The thoughts come back, usually louder. That is a clue that the problem may not sit in the thinking itself.
 
 ## Thinking as a way of feeling safe
