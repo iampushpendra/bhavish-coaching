@@ -19,6 +19,19 @@
 - Use headings, and link to a relevant page such as https://bhavishahuja.com/individuals.html
 - Describe clients only with their permission, and never in a way that identifies them.
 
+**What we learned about ranking (checked 2 January 2027)**
+
+We compared image-compression websites on Google, Bing and Brave. Squoosh is a good tool, but its homepage has only about 80 words and its title is just "Squoosh". For "compress image online" it wasn't on page 1 of Google or Bing, and was about 16th on Brave. TinyPNG, whose homepage has a descriptive title and about 2,800 words, was on page 1 of Google. This was one check of three searches, so treat it as a guide, not proof.
+
+For our articles:
+- **Say what it is in the title.** A clever name alone doesn't tell Google or a reader what the page is about.
+- **Answer one question per article.** If two questions deserve full answers, write two articles and link them to each other.
+- **Explain it in words on the page.** Cover the question properly, but don't pad it to reach a word count.
+- **Get mentioned elsewhere.** Squoosh did show up for "best image compression tool for blog": it was the 3rd site on Google, and Brave's AI answer recommended it. Guest articles, podcasts, interviews and honest "best of" lists can all help people find us.
+- **Check more than Google.** Results differ a lot between search engines, so search for the article's question on Bing and Brave too.
+
+**Which picture tool to use:** Squoosh for one picture at a time, when you want to control the quality; your pictures stay on your computer. https://tinypng.com is easier for several at once, but it uploads them to its server, so don't use it for private pictures.
+
 # How to change the main website
 
 Go to https://app.pagescms.org and open **bhavish-coaching**. Click **Save** after any change. It normally appears on the website within a few minutes.

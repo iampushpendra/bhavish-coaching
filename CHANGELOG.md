@@ -2,6 +2,10 @@
 
 All notable changes to this site. Versions follow semver (MAJOR.MINOR.PATCH).
 
+## [2.4.2] — 2027-01-02
+### Added
+- `BLOG-GUIDE.md`: what we learned about ranking on Google, Bing and Brave, and when to use Squoosh or TinyPNG.
+
 ## [2.4.1] — 2027-01-02
 ### Changed
 - Article pictures compressed from 17.4 MB to 1.2 MB in total, so the Library loads much faster.
