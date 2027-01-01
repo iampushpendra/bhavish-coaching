@@ -10,6 +10,7 @@ description: >-
   An inquiry into awareness, identity and the possibility of seeing a thought
   without becoming it.
 topic: Philosophy
+image: /assets/uploads/from-anger-to-awareness.png
 date: 2027-01-01
 published: true
 ---
