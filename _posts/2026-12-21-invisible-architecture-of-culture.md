@@ -10,7 +10,7 @@ description: >-
   How assumptions, relationships and everyday responses shape the culture people
   actually experience.
 topic: Leadership
-image: /assets/uploads/culture-built-by-repetition.png
+image: /assets/uploads/culture-built-by-repetition.jpg
 date: 2027-01-01
 published: true
 ---

@@ -1,6 +1,6 @@
 # WITHN Advisory — Bhavish Ahuja
 
-Current version: **2.4.0** (2027-01-02)
+Current version: **2.4.1** (2027-01-02)
 
 Static website for Bhavish Ahuja / WITHN Advisory (human transformation & conscious leadership).
 Live at https://bhavishahuja.com/ via GitHub Pages (deploys on push to `main`).

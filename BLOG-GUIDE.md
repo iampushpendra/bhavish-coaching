@@ -5,7 +5,7 @@
 **Write a post**
 1. Go to https://app.pagescms.org, sign in and open **bhavish-coaching**.
 2. Open **Blog posts** and click **Write a new post**.
-3. Fill in the title, summary and topic. Add a cover image if you like (under 3 MB).
+3. Fill in the title, summary and topic. Add a cover image if you like. Shrink it first at https://squoosh.app (choose MozJPEG, aim for under 300 KB) so the page loads fast.
 4. Write the article, or paste it in.
 5. Turn on **Show on website** and click **Save**. It normally appears on bhavishahuja.com within a few minutes.
 

@@ -10,7 +10,7 @@ description: >-
   Why understanding a pattern rarely ends it, and what has to happen between
   insight and real change.
 topic: Human behaviour
-image: /assets/uploads/knowing-better-doing-better.png
+image: /assets/uploads/knowing-better-doing-better.jpg
 date: 2027-01-01
 published: true
 ---

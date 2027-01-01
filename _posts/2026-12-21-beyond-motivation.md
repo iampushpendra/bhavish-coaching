@@ -10,7 +10,7 @@ description: >-
   A first look at the five movements of WITHN and the inner conditions that
   influence action.
 topic: WITHN
-image: /assets/uploads/beyond-motivation-the-withn-path.png
+image: /assets/uploads/beyond-motivation-the-withn-path.jpg
 date: 2027-01-01
 published: true
 ---

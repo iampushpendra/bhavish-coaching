@@ -5,7 +5,7 @@ description: >-
   repetitive thought patterns and develop mental clarity through greater
   self-awareness and conscious responses.
 topic: Psychology
-image: /assets/uploads/10-questions-for-an-overthinking-mind.png
+image: /assets/uploads/10-questions-for-an-overthinking-mind.jpg
 date: 2027-01-01
 published: true
 ---

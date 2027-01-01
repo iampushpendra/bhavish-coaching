@@ -11,7 +11,7 @@ description: >-
   Leadership is tested less by what we know than by what remains available to us
   when the stakes rise.
 topic: Leadership
-image: /assets/uploads/what-pressure-reveals-about-leadership.png
+image: /assets/uploads/what-pressure-reveals-about-leadership.jpg
 date: 2027-01-01
 published: true
 ---

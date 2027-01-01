@@ -10,7 +10,7 @@ description: >-
   When repetitive thought becomes a response to uncertainty, emotion or the need
   for control—and why more thinking rarely ends it.
 topic: Psychology
-image: /assets/uploads/finding-safety-in-the-mind-s-storm.png
+image: /assets/uploads/finding-safety-in-the-mind-s-storm.jpg
 date: 2027-01-01
 published: true
 ---
