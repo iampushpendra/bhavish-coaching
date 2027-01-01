@@ -1,0 +1,41 @@
+# Pages CMS (https://pagescms.org): the form Bhavish uses at https://app.pagescms.org
+media:
+  input: assets/uploads
+  output: /assets/uploads
+  categories: [image]
+  rename: safe
+  maxsize: 3MB
+settings:
+  config: false
+  content:
+    merge: true
+  commit:
+    identity: user
+  site:
+    url: https://bhavishahuja.com
+content:
+  - name: posts
+    label: Blog posts
+    type: collection
+    path: _posts
+    filename: '{year}-{month}-{day}-{primary}.md'
+    create: { label: Write a new post }
+    operations: { rename: false }
+    view:
+      fields: [title, topic, published, date]
+      primary: title
+      sort: [date, title]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: description, label: Summary, type: text, required: true, description: One or two sentences. Shown on the card and in Google results. }
+      - name: topic
+        label: Topic
+        type: select
+        required: true
+        options:
+          values: [Human behaviour, Psychology, Leadership, Neuroscience, Philosophy, WITHN]
+      - { name: image, label: Cover image (optional), type: image }
+      - { name: date, label: Date, type: date, required: true }
+      - { name: body, label: Article, type: rich-text }
+      - { name: published, label: Show on website, type: boolean, default: false, description: Leave off for a draft. Turn on and save to publish. }

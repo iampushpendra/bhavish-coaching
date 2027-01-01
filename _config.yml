@@ -1,0 +1,20 @@
+title: WITHN Advisory
+url: https://bhavishahuja.com
+baseurl: ""
+description: Perspectives on psychology, leadership and human behaviour from Bhavish Ahuja.
+timezone: Asia/Kolkata
+future: true
+logo: /photo.jpg
+twitter:
+  username: BhavishAhuja
+  card: summary_large_image
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+exclude: [README.md, CHANGELOG.md, BLOG-GUIDE.md]
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post, permalink: "/library/:title/", author: Bhavish Ahuja, image: /photo.jpg }
+  - scope: { path: google846fa3a21a23b5fc.html }
+    values: { sitemap: false }

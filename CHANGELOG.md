@@ -2,6 +2,14 @@
 
 All notable changes to this site. Versions follow semver (MAJOR.MINOR.PATCH).
 
+## [2.3.0] — 2027-01-01
+### Added
+- Blog CMS: posts can be written and published at app.pagescms.org without touching code (`.pages.yml`, `BLOG-GUIDE.md`).
+- Delhi NCR / online sections on the homepage, Advisory and Individuals pages; `robots.txt`; RSS feed.
+### Changed
+- New search titles and descriptions on all main pages, and fuller structured data on the homepage.
+- The six essays are now Markdown posts at the same addresses. Library, homepage previews and sitemap are generated from the posts.
+
 ## [2.2.0] — 2026-12-31
 ### Changed
 - The site's main address is now https://bhavishahuja.com (added `CNAME`). Canonical, Open Graph, Twitter, structured data and sitemap URLs updated to match.
