@@ -1,15 +1,20 @@
 ---
-title: "What pressure reveals about leadership"
-description: "Leadership is tested less by what we know than by what remains available to us when the stakes rise."
-topic: Leadership
-date: 2026-12-21 16:00:00 +0530
-published: true
-lead: "Most leaders can describe good leadership. The harder question is what is still available to them at 6pm on a bad day, with a deadline slipping and a board member on the phone."
-card_words: "UNDER / PRESSURE"
+lead: >-
+  Most leaders can describe good leadership. The harder question is what is
+  still available to them at 6pm on a bad day, with a deadline slipping and a
+  board member on the phone.
+card_words: UNDER / PRESSURE
 author: WITHN Advisory
 permalink: /essay-what-pressure-reveals.html
+title: What pressure reveals about leadership
+description: >-
+  Leadership is tested less by what we know than by what remains available to us
+  when the stakes rise.
+topic: Leadership
+image: /assets/uploads/what-pressure-reveals-about-leadership.png
+date: 2027-01-01
+published: true
 ---
-
 Leadership programmes are full of sound advice: listen before you respond, stay curious, separate the person from the problem, communicate the why. Few leaders disagree with any of it. Yet in many organisations the gap between what leaders endorse and how they behave under pressure is where trust is won or lost.
 
 ## Pressure narrows the field
