@@ -1,15 +1,18 @@
 ---
-title: "The space between experience and the one who notices"
-description: "An inquiry into awareness, identity and the possibility of seeing a thought without becoming it."
-topic: Philosophy
-date: 2026-12-21 14:00:00 +0530
-published: true
-lead: "There is a difference between having a thought and being had by it. Much of inner freedom lives in that small difference."
-card_words: "THE / OBSERVER"
+lead: >-
+  There is a difference between having a thought and being had by it. Much of
+  inner freedom lives in that small difference.
+card_words: THE / OBSERVER
 author: WITHN Advisory
 permalink: /essay-the-observer.html
+title: The space between experience and the one who notices
+description: >-
+  An inquiry into awareness, identity and the possibility of seeing a thought
+  without becoming it.
+topic: Philosophy
+date: 2027-01-01
+published: true
 ---
-
 Notice what happens when you are angry. Usually there is no gap: the anger and the person are the same thing. The thought "this is unfair" does not feel like a thought; it feels like the truth. Then, occasionally, something shifts. You catch yourself. *I am angry.* The anger is still there, but now there is someone noticing it.
 
 That moment of noticing is ordinary—everyone has experienced it—and yet it points towards one of the oldest questions in philosophy and contemplative practice: who, or what, is doing the noticing?
