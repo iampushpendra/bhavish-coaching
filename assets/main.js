@@ -16,7 +16,7 @@ if(form){
       if(!r.ok)throw new Error(r.status);
       form.reset();note.textContent='Thank you. Your message has been sent — Bhavish will reply by email.';
     }catch(err){
-      note.innerHTML='Sorry, the message could not be sent. Please email <a href="mailto:bhavishahuja@gmail.com">bhavishahuja@gmail.com</a> directly.';
+      const mail=document.querySelector('.footer-social a[href^="mailto:"]');note.textContent='Sorry, the message could not be sent. Please email us directly'+(mail?' at ':'.');if(mail)note.append(mail.cloneNode(true));;
     }finally{btn.disabled=false;}
   });
 }

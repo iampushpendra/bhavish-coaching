@@ -39,3 +39,1465 @@ content:
       - { name: date, label: Date, type: date, required: true }
       - { name: body, label: Article, type: rich-text }
       - { name: published, label: Show on website, type: boolean, default: false, description: Leave off for a draft. Turn on and save to publish. }
+  - name: "pages"
+    label: "Website pages"
+    type: "group"
+    items:
+      - name: "page_home"
+        label: "Home"
+        type: "file"
+        path: "_data/pages/home.yml"
+        operations:
+          delete: false
+        site:
+          path: "/"
+        fields:
+          - name: "seo"
+            label: "Google search title and description"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "title"
+                label: "Title in Google"
+                type: "string"
+                required: true
+              - name: "description"
+                label: "Description in Google"
+                type: "text"
+                required: true
+          - name: "hero"
+            label: "Top banner"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "intro"
+                label: "Introduction"
+                type: "text"
+              - name: "button"
+                label: "Button or link text"
+                type: "string"
+              - name: "button_2"
+                label: "Button or link text 2"
+                type: "string"
+              - name: "founder_line"
+                label: "Founder line"
+                type: "string"
+                description: "Put two stars on each side, `**like this**`, for bold."
+              - label: "Picture"
+                type: "image"
+                name: "picture"
+              - name: "picture_text"
+                label: "Picture description (for Google and screen readers)"
+                type: "string"
+              - name: "side_note"
+                label: "Vertical note"
+                type: "text"
+          - name: "question"
+            label: "The human question"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "section_label"
+                label: "Section label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+              - name: "button"
+                label: "Button or link text"
+                type: "string"
+          - name: "principle"
+            label: "The principle"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "section_label"
+                label: "Section label"
+                type: "string"
+              - name: "caption"
+                label: "Caption"
+                type: "text"
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+              - name: "button"
+                label: "Button or link text"
+                type: "string"
+          - name: "work"
+            label: "The work"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "section_label"
+                label: "Section label"
+                type: "string"
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+              - label: "Cards"
+                type: "object"
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: "{index}. {title}"
+                fields:
+                  - name: "title"
+                    label: "Title"
+                    type: "string"
+                    required: true
+                  - name: "text"
+                    label: "Text"
+                    type: "text"
+                  - name: "link_text"
+                    label: "Link text"
+                    type: "string"
+                  - name: "link"
+                    label: "Opens page"
+                    type: "select"
+                    required: true
+                    options:
+                      values:
+                        - value: "/withn.html"
+                          label: "WITHN"
+                        - value: "/advisory.html"
+                          label: "Advisory & Learning"
+                        - value: "/individuals.html"
+                          label: "Individuals"
+                        - value: "/insights.html"
+                          label: "The Library"
+                        - value: "/about.html"
+                          label: "About"
+                        - value: "/contact.html"
+                          label: "Contact"
+                  - name: "symbol"
+                    label: "Small symbol (optional)"
+                    type: "string"
+                  - name: "highlight"
+                    label: "Dark highlighted card"
+                    type: "boolean"
+                name: "cards"
+          - name: "framework"
+            label: "WITHN framework"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+              - name: "button"
+                label: "Button or link text"
+                type: "string"
+              - name: "side_note"
+                label: "Side note"
+                type: "text"
+          - name: "audience"
+            label: "Who this is for"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "section_label"
+                label: "Section label"
+                type: "string"
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "small_text"
+                label: "Quiet text"
+                type: "text"
+              - label: "List"
+                type: "object"
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: "{index}. {title}"
+                fields:
+                  - name: "title"
+                    label: "Title"
+                    type: "string"
+                    required: true
+                  - name: "text"
+                    label: "Text"
+                    type: "text"
+                  - name: "link"
+                    label: "Opens page"
+                    type: "select"
+                    required: true
+                    options:
+                      values:
+                        - value: "/withn.html"
+                          label: "WITHN"
+                        - value: "/advisory.html"
+                          label: "Advisory & Learning"
+                        - value: "/individuals.html"
+                          label: "Individuals"
+                        - value: "/insights.html"
+                          label: "The Library"
+                        - value: "/about.html"
+                          label: "About"
+                        - value: "/contact.html"
+                          label: "Contact"
+                name: "cards"
+          - name: "founder"
+            label: "The founder"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - label: "Picture"
+                type: "image"
+                name: "picture"
+              - name: "picture_text"
+                label: "Picture description (for Google and screen readers)"
+                type: "string"
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+              - name: "signature"
+                label: "Signature"
+                type: "string"
+              - name: "button"
+                label: "Button or link text"
+                type: "string"
+          - name: "library"
+            label: "Library preview"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "section_label"
+                label: "Section label"
+                type: "string"
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "button"
+                label: "Button or link text"
+                type: "string"
+          - name: "newsletter"
+            label: "Sunday newsletter"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+              - name: "button"
+                label: "Button or link text"
+                type: "string"
+          - name: "next_step"
+            label: "Next step"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+              - name: "button"
+                label: "Button or link text"
+                type: "string"
+              - name: "button_2"
+                label: "Button or link text 2"
+                type: "string"
+          - name: "locations"
+            label: "Where we work"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "section_label"
+                label: "Section label"
+                type: "string"
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+              - label: "Cards"
+                type: "object"
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: "{index}. {title}"
+                fields:
+                  - name: "title"
+                    label: "Title"
+                    type: "string"
+                    required: true
+                  - name: "text"
+                    label: "Text"
+                    type: "text"
+                  - name: "link_text"
+                    label: "Link text"
+                    type: "string"
+                  - name: "link"
+                    label: "Opens page"
+                    type: "select"
+                    required: true
+                    options:
+                      values:
+                        - value: "/withn.html"
+                          label: "WITHN"
+                        - value: "/advisory.html"
+                          label: "Advisory & Learning"
+                        - value: "/individuals.html"
+                          label: "Individuals"
+                        - value: "/insights.html"
+                          label: "The Library"
+                        - value: "/about.html"
+                          label: "About"
+                        - value: "/contact.html"
+                          label: "Contact"
+                name: "cards"
+      - name: "page_withn"
+        label: "WITHN"
+        type: "file"
+        path: "_data/pages/withn.yml"
+        operations:
+          delete: false
+        site:
+          path: "/withn.html"
+        fields:
+          - name: "seo"
+            label: "Google search title and description"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "title"
+                label: "Title in Google"
+                type: "string"
+                required: true
+              - name: "description"
+                label: "Description in Google"
+                type: "text"
+                required: true
+          - name: "hero"
+            label: "Top banner"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "intro"
+                label: "Introduction"
+                type: "text"
+              - name: "button"
+                label: "Button or link text"
+                type: "string"
+              - name: "button_2"
+                label: "Button or link text 2"
+                type: "string"
+          - name: "why"
+            label: "Why WITHN"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+          - name: "movements"
+            label: "The five movements"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - label: "Steps"
+                type: "object"
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: "{mark} {title}"
+                fields:
+                  - name: "mark"
+                    label: "Letter or number"
+                    type: "string"
+                  - name: "title"
+                    label: "Title"
+                    type: "string"
+                    required: true
+                  - name: "text"
+                    label: "Text"
+                    type: "text"
+                name: "steps"
+              - name: "note"
+                label: "Note"
+                type: "text"
+          - name: "contexts"
+            label: "Two contexts"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - label: "Items"
+                type: "object"
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: "{index}. {title}"
+                fields:
+                  - name: "title"
+                    label: "Title"
+                    type: "string"
+                    required: true
+                  - name: "text"
+                    label: "Text"
+                    type: "text"
+                name: "items"
+          - name: "design"
+            label: "Interdisciplinary by design"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+              - name: "label_2"
+                label: "Small label 2"
+                type: "string"
+              - name: "heading_2"
+                label: "Heading 2"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text_2"
+                label: "Text 2"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+              - name: "button"
+                label: "Button or link text"
+                type: "string"
+          - name: "next_step"
+            label: "Next step"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+              - name: "button"
+                label: "Button or link text"
+                type: "string"
+              - name: "button_2"
+                label: "Button or link text 2"
+                type: "string"
+      - name: "page_advisory"
+        label: "Advisory & Learning"
+        type: "file"
+        path: "_data/pages/advisory.yml"
+        operations:
+          delete: false
+        site:
+          path: "/advisory.html"
+        fields:
+          - name: "seo"
+            label: "Google search title and description"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "title"
+                label: "Title in Google"
+                type: "string"
+                required: true
+              - name: "description"
+                label: "Description in Google"
+                type: "text"
+                required: true
+          - name: "hero"
+            label: "Top banner"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "intro"
+                label: "Introduction"
+                type: "text"
+              - name: "button"
+                label: "Button or link text"
+                type: "string"
+              - name: "button_2"
+                label: "Button or link text 2"
+                type: "string"
+          - name: "human_side"
+            label: "The human side of performance"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+          - name: "areas"
+            label: "Areas of advisory"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - label: "Items"
+                type: "object"
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: "{index}. {title}"
+                fields:
+                  - name: "title"
+                    label: "Title"
+                    type: "string"
+                    required: true
+                  - name: "text"
+                    label: "Text"
+                    type: "text"
+                name: "items"
+          - name: "how"
+            label: "How we work"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - label: "Steps"
+                type: "object"
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: "{mark} {title}"
+                fields:
+                  - name: "mark"
+                    label: "Letter or number"
+                    type: "string"
+                  - name: "title"
+                    label: "Title"
+                    type: "string"
+                    required: true
+                  - name: "text"
+                    label: "Text"
+                    type: "text"
+                name: "steps"
+              - name: "note"
+                label: "Note"
+                type: "text"
+          - name: "change"
+            label: "What can change"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+              - name: "label_2"
+                label: "Small label 2"
+                type: "string"
+              - name: "heading_2"
+                label: "Heading 2"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text_2"
+                label: "Text 2"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+              - name: "button"
+                label: "Button or link text"
+                type: "string"
+          - name: "faq"
+            label: "Questions & answers"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - label: "Questions & answers"
+                type: "object"
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: "{index}. {question}"
+                fields:
+                  - name: "question"
+                    label: "Question"
+                    type: "string"
+                    required: true
+                  - name: "answer"
+                    label: "Answer"
+                    type: "text"
+                    required: true
+                name: "questions"
+          - name: "location"
+            label: "Location & reach"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "section_label"
+                label: "Section label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+      - name: "page_individuals"
+        label: "Individuals"
+        type: "file"
+        path: "_data/pages/individuals.yml"
+        operations:
+          delete: false
+        site:
+          path: "/individuals.html"
+        fields:
+          - name: "seo"
+            label: "Google search title and description"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "title"
+                label: "Title in Google"
+                type: "string"
+                required: true
+              - name: "description"
+                label: "Description in Google"
+                type: "text"
+                required: true
+          - name: "hero"
+            label: "Top banner"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "intro"
+                label: "Introduction"
+                type: "text"
+              - name: "button"
+                label: "Button or link text"
+                type: "string"
+              - name: "button_2"
+                label: "Button or link text 2"
+                type: "string"
+          - name: "begin"
+            label: "Recognising something needs attention"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+          - name: "pathways"
+            label: "Pathways"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - label: "Items"
+                type: "object"
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: "{index}. {title}"
+                fields:
+                  - name: "title"
+                    label: "Title"
+                    type: "string"
+                    required: true
+                  - name: "text"
+                    label: "Text"
+                    type: "text"
+                name: "items"
+          - name: "lens"
+            label: "The WITHN lens"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+              - name: "button"
+                label: "Button or link text"
+                type: "string"
+          - name: "book"
+            label: "The book"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - label: "Picture"
+                type: "image"
+                name: "picture"
+              - name: "picture_text"
+                label: "Picture description (for Google and screen readers)"
+                type: "string"
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "small_text"
+                label: "Quiet text"
+                type: "text"
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+              - name: "button"
+                label: "Button or link text"
+                type: "string"
+          - name: "faq"
+            label: "Questions & answers"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - label: "Questions & answers"
+                type: "object"
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: "{index}. {question}"
+                fields:
+                  - name: "question"
+                    label: "Question"
+                    type: "string"
+                    required: true
+                  - name: "answer"
+                    label: "Answer"
+                    type: "text"
+                    required: true
+                name: "questions"
+          - name: "next_step"
+            label: "Next step"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+              - name: "button"
+                label: "Button or link text"
+                type: "string"
+          - name: "location"
+            label: "Working together"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "section_label"
+                label: "Section label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+      - name: "page_library"
+        label: "The Library (page text)"
+        type: "file"
+        path: "_data/pages/library.yml"
+        operations:
+          delete: false
+        site:
+          path: "/insights.html"
+        fields:
+          - name: "seo"
+            label: "Google search title and description"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "title"
+                label: "Title in Google"
+                type: "string"
+                required: true
+              - name: "description"
+                label: "Description in Google"
+                type: "text"
+                required: true
+          - name: "hero"
+            label: "Top banner"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "intro"
+                label: "Introduction"
+                type: "text"
+          - name: "posts"
+            label: "Blog list"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+          - name: "more"
+            label: "More than articles"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+          - name: "newsletter"
+            label: "Sunday newsletter"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+              - name: "button"
+                label: "Button or link text"
+                type: "string"
+      - name: "page_about"
+        label: "About"
+        type: "file"
+        path: "_data/pages/about.yml"
+        operations:
+          delete: false
+        site:
+          path: "/about.html"
+        fields:
+          - name: "seo"
+            label: "Google search title and description"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "title"
+                label: "Title in Google"
+                type: "string"
+                required: true
+              - name: "description"
+                label: "Description in Google"
+                type: "text"
+                required: true
+          - name: "hero"
+            label: "Top banner"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "intro"
+                label: "Introduction"
+                type: "text"
+          - name: "intro"
+            label: "Introduction"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - label: "Picture"
+                type: "image"
+                name: "picture"
+              - name: "picture_text"
+                label: "Picture description (for Google and screen readers)"
+                type: "string"
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+              - name: "signature"
+                label: "Signature"
+                type: "string"
+          - name: "journey"
+            label: "The journey"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+          - name: "inward"
+            label: "The inquiry turned inward"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+              - name: "button"
+                label: "Button or link text"
+                type: "string"
+          - name: "today"
+            label: "What I do today"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - label: "Items"
+                type: "object"
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: "{index}. {title}"
+                fields:
+                  - name: "title"
+                    label: "Title"
+                    type: "string"
+                    required: true
+                  - name: "text"
+                    label: "Text"
+                    type: "text"
+                name: "items"
+          - name: "background"
+            label: "Background & practice"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - label: "Items"
+                type: "object"
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: "{index}. {title}"
+                fields:
+                  - name: "title"
+                    label: "Title"
+                    type: "string"
+                    required: true
+                  - name: "text"
+                    label: "Text"
+                    type: "text"
+                name: "items"
+          - name: "next_step"
+            label: "Next step"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+              - name: "button"
+                label: "Button or link text"
+                type: "string"
+              - name: "button_2"
+                label: "Button or link text 2"
+                type: "string"
+      - name: "page_contact"
+        label: "Contact"
+        type: "file"
+        path: "_data/pages/contact.yml"
+        operations:
+          delete: false
+        site:
+          path: "/contact.html"
+        fields:
+          - name: "seo"
+            label: "Google search title and description"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "title"
+                label: "Title in Google"
+                type: "string"
+                required: true
+              - name: "description"
+                label: "Description in Google"
+                type: "text"
+                required: true
+          - name: "hero"
+            label: "Top banner"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "intro"
+                label: "Introduction"
+                type: "text"
+          - name: "form"
+            label: "Enquiry section"
+            type: "object"
+            collapsible:
+              collapsed: true
+            fields:
+              - name: "label"
+                label: "Small label"
+                type: "string"
+              - name: "heading"
+                label: "Heading"
+                type: "text"
+                required: true
+                description: "Each line here is a new line on the page. Put stars around words, `*like this*`, to colour them."
+              - name: "text"
+                label: "Text"
+                type: "rich-text"
+                options:
+                  media: false
+                  switcher: false
+              - name: "small_text"
+                label: "Quiet text"
+                type: "text"
+              - name: "form_note"
+                label: "Note under the form"
+                type: "string"
+  - name: "settings"
+    label: "Logo & footer"
+    type: "file"
+    path: "_data/settings.yml"
+    operations:
+      delete: false
+    fields:
+      - name: "logo"
+        label: "Logo"
+        type: "image"
+        description: "Best as a PNG with a transparent background. Leave empty to show the W circle."
+      - name: "footer_logo"
+        label: "Logo for the dark footer (optional)"
+        type: "image"
+        description: "Use a light version if the main logo is hard to see on a dark background."
+      - name: "show_name"
+        label: "Show the name next to the logo"
+        type: "boolean"
+      - name: "name"
+        label: "Name"
+        type: "string"
+      - name: "tagline"
+        label: "Line under the name"
+        type: "string"
+      - name: "button"
+        label: "Top-right button text"
+        type: "string"
+      - name: "footer_text"
+        label: "Footer text"
+        type: "text"
+      - name: "closing_line"
+        label: "Last line in the footer"
+        type: "string"
+      - name: "copyright"
+        label: "Copyright name"
+        type: "string"
+      - name: "email"
+        label: "Public email address"
+        type: "string"
+        description: "Changes the address shown on the website. Messages from the enquiry form still go to the original inbox."
+      - name: "social"
+        label: "Social links"
+        type: "object"
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{name}"
+        fields:
+          - name: "name"
+            label: "Name"
+            type: "string"
+            required: true
+          - name: "url"
+            label: "Full link"
+            type: "string"
+            required: true

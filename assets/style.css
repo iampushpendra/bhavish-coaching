@@ -35,3 +35,7 @@
 .article-body ol{padding-left:20px;margin:0 0 24px}
 .article-body blockquote{font-size:14px;color:var(--muted);border-left:2px solid var(--rust);padding:6px 0 6px 16px;margin:36px 0}
 .article-body blockquote p{margin:0}
+
+/* Uploaded logo */
+.brand-logo{height:44px;width:auto;max-width:200px;object-fit:contain}
+@media(max-width:760px){.brand-logo{height:36px;max-width:140px}}

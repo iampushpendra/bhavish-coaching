@@ -1,0 +1,53 @@
+seo:
+  title: "About Bhavish Ahuja | Coach, Therapist & Corporate Trainer"
+  description: "Learn about Bhavish Ahuja's journey across physics, technology, creative practice and human behaviour, and his work in coaching, therapy and leadership development."
+hero:
+  label: "THE PERSON BEHIND THE INQUIRY"
+  heading: "I have spent much of my life\ntrying to understand\n*what lies beneath what we see.*"
+  intro: "The work I do today sits at the intersection of human behaviour, psychology, leadership, creative inquiry and the enduring questions of what it means to be human."
+intro:
+  picture: "/assets/uploads/bhavish-book.webp"
+  picture_text: "Bhavish Ahuja holding Becoming The Answer"
+  label: "BHAVISH AHUJA"
+  heading: "A question that kept opening new doors."
+  text: "Why do intelligent, capable people continue to struggle with the very experiences they most want to change?\n\nThat question has followed me across disciplines and professions. It continues to shape how I think about the mind, behaviour, leadership and the possibility of meaningful change."
+  signature: "Bhavish Ahuja"
+journey:
+  label: "FROM PHYSICS TO HUMAN BEHAVIOUR"
+  heading: "A journey across different ways of seeing."
+  text: "My academic journey began with physics and continued into a Master's in Computing Science in England. I then worked as an IT consultant across Europe and New Zealand, spending years in environments shaped by systems, complexity and problem-solving.\n\nOver time, my interests moved towards photography, contemporary art and information design. These creative disciplines offered another way to explore structure, perception, meaning and the ways people make sense of the world.\n\nThe inquiry gradually turned inward. I began studying psychology, psychotherapy, hypnotherapy, neuroscience, emotional processes, human behaviour, leadership, philosophy and contemplative traditions."
+inward:
+  label: "THE INQUIRY TURNED INWARD"
+  heading: "Understanding is not the same as transformation."
+  text: "Across these different fields, I kept returning to one observation: knowing what to do does not always mean being able to do it—particularly when emotion, identity, pressure and deeply familiar patterns are involved.\n\nI began looking for a way to connect these inquiries without pretending that every discipline says the same thing. WITHN emerged as a practical framework for exploring the inner processes that shape human experience and action.\n\nIt is not offered as a final answer. It is a structure for better questions, deeper awareness and more intentional application."
+  button: "Explore the WITHN framework"
+today:
+  label: "WHAT I DO TODAY"
+  heading: "Translating inquiry into practice."
+  items:
+    - title: "Organisations & leaders"
+      text: "Leadership development, organisational learning, executive development, advisory, keynotes and facilitated conversations."
+    - title: "Individuals & groups"
+      text: "Transformational coaching, therapeutic practice and group experiences that support self-understanding and meaningful change."
+    - title: "Writing & thought leadership"
+      text: "Exploring the intersections of psychology, neuroscience, philosophy, human behaviour and conscious leadership through writing, speaking and original frameworks."
+background:
+  label: "AT A GLANCE"
+  heading: "Background & practice."
+  items:
+    - title: "Education"
+      text: "Physics, followed by a Master's in Computing Science at Newcastle University, England (2001–2003)."
+    - title: "Author"
+      text: "*Becoming The Answer*."
+    - title: "Original work"
+      text: "Creator of WITHN™, an inner leadership framework integrating behavioural psychology, emotional intelligence, neuroscience and subconscious patterning. Writes the weekly LinkedIn newsletter *WITHN | Becoming Human*."
+    - title: "Methods used in practice"
+      text: "Conversational hypnotherapy, NLP, EFT, art therapy, transformational and mindset coaching."
+    - title: "Where"
+      text: "Based in Gurgaon. Working with organisations and individuals across Delhi NCR, India and internationally, in person and online."
+next_step:
+  label: "CONTINUE THE CONVERSATION"
+  heading: "Ideas become meaningful\n*when they meet life.*"
+  text: "Explore the framework, enter the library or begin a conversation about the work."
+  button: "Begin a conversation"
+  button_2: "Visit the Library"

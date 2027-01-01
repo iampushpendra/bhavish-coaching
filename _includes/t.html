@@ -1,0 +1,1 @@
+{% assign t_parts = include.t | strip | escape | newline_to_br | split: "*" %}{% for t_part in t_parts %}{% assign t_odd = forloop.index0 | modulo: 2 %}{% if t_odd == 1 %}<em>{{ t_part }}</em>{% else %}{{ t_part }}{% endif %}{% endfor %}

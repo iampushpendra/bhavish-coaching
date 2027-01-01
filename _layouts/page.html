@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">{% assign seo_data = site.data.pages[page.content_key].seo %}{% assign title = seo_data.title | escape %}{% assign desc = seo_data.description | strip_newlines | escape %}{% assign url = page.url | replace: "/index.html", "/" | prepend: site.url %}
+<title>{{ title }}</title><meta name="description" content="{{ desc }}"><meta name="theme-color" content="#f7f5f0">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/style.css">
+<meta name="robots" content="index, follow, max-image-preview:large"><link rel="canonical" href="{{ url }}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="WITHN Advisory"><meta property="og:title" content="{{ title }}"><meta property="og:description" content="{{ desc }}"><meta property="og:url" content="{{ url }}"><meta property="og:image" content="{{ site.url }}/photo.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@BhavishAhuja"><meta name="twitter:title" content="{{ title }}"><meta name="twitter:description" content="{{ desc }}"><meta name="twitter:image" content="{{ site.url }}/photo.jpg">
+{% if page.content_key == "home" %}{% include home-schema.html %}{% endif %}</head><body>{% include header.html %}<main>
+{{ content }}</main>{% include footer.html %}</body></html>

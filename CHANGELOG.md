@@ -2,6 +2,13 @@
 
 All notable changes to this site. Versions follow semver (MAJOR.MINOR.PATCH).
 
+## [2.4.0] — 2027-01-02
+### Added
+- All main pages can be edited in Pages CMS: text, pictures, buttons, cards, FAQs and Google titles.
+- Logo & footer form: upload a logo, change the name, tagline, footer, email and social links across the whole site.
+### Changed
+- Shared header and footer, instead of a copy in every page. No visible change to the design or content.
+
 ## [2.3.1] — 2027-01-01
 ### Fixed
 - `https://www.bhavishahuja.com` no longer shows a certificate warning: `www` now redirects through GoDaddy (DNS change only).

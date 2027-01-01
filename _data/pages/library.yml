@@ -1,0 +1,18 @@
+seo:
+  title: "Insights on Psychology, Leadership & Human Behaviour | WITHN"
+  description: "Read perspectives from Bhavish Ahuja on psychology, emotional wellbeing, leadership, neuroscience, human behaviour and personal transformation."
+hero:
+  label: "THE WITHN KNOWLEDGE LIBRARY"
+  heading: "Ideas that help us\n*see differently.*"
+  intro: "Perspectives on psychology, neuroscience, leadership, human behaviour, philosophy and the science of human transformation. Not simply to collect more information—but to make better sense of what we experience."
+posts:
+  label: "EXPLORE BY LENS"
+more:
+  label: "MORE THAN ARTICLES"
+  heading: "A library that can grow with the inquiry."
+  text: "Over time, this space can bring together long-form essays, research translations, original frameworks, visual thinking, stories, case studies, reading collections and downloadable resources.\n\nResearch summaries should distinguish findings from interpretation and practical application. Case studies should be published only with appropriate permission and anonymisation."
+newsletter:
+  label: "A THOUGHTFUL NOTE, EVERY SUNDAY"
+  heading: "One idea worth\n*carrying into the week.*"
+  text: "Join the mailing list for reflections on the inner dimensions of work and life."
+  button: "Join the mailing list"
