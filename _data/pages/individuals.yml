@@ -1,61 +1,135 @@
 seo:
-  title: "Therapy & Transformational Coaching | Delhi NCR & Online | Bhavish Ahuja"
-  description: "Explore individual therapeutic support and transformational coaching with Bhavish Ahuja. In-person options around Delhi NCR, subject to availability, and online sessions internationally."
+  title: Therapy & Transformational Coaching | Delhi NCR & Online | Bhavish Ahuja
+  description: >-
+    Explore individual therapeutic support and transformational coaching with
+    Bhavish Ahuja. In-person options around Delhi NCR, subject to availability,
+    and online sessions internationally.
 hero:
-  label: "INDIVIDUAL & GROUP TRANSFORMATION"
-  heading: "Sometimes knowing what is wrong\n*doesn't change how it feels.*"
-  intro: "A thoughtful space to understand the patterns shaping your emotions, relationships, choices and experience of life—and to explore what may become possible when those patterns are seen more clearly."
-  button: "Explore individual work"
-  button_2: "Understand the pathways"
+  label: INDIVIDUAL & GROUP TRANSFORMATION
+  heading: |-
+    Sometimes knowing what is wrong
+    *doesn't change how it feels.*
+  intro: >-
+    A thoughtful space to understand the patterns shaping your emotions,
+    relationships, choices and experience of life - and to explore what may
+    become possible when those patterns are seen more clearly.
+  button: Explore individual work
+  button_2: Understand the pathways
 begin:
-  label: "YOU DON'T NEED TO HAVE IT ALL FIGURED OUT"
-  heading: "Sometimes the first step is simply recognising that something needs attention."
-  text: "You may be experiencing stress or overwhelm. You may find yourself overthinking, struggling with confidence, repeating relationship patterns or navigating a transition. Perhaps there is no single problem you can name—only a sense that something within your life needs a closer look.\n\nThe work begins with listening, understanding context and identifying an appropriate way forward. There is no fixed formula for a human being."
+  label: YOU DON'T NEED TO HAVE IT ALL FIGURED OUT
+  heading: >-
+    Sometimes the first step is simply recognizing that something needs
+    attention.
+  text: >-
+    You may be experiencing stress or overwhelm. You may find yourself
+    overthinking, struggling with confidence, repeating relationship patterns or
+    navigating a transition. Perhaps there is no single problem you can name -
+    only a sense that something within your life needs a closer look.
+
+
+    The work begins with listening, understanding context and identifying an
+    appropriate way forward. There is no fixed formula for a human being.
 pathways:
-  label: "DIFFERENT PATHWAYS · ONE HUMAN FOUNDATION"
-  heading: "Choose the kind of support that fits the question you are carrying."
+  label: DIFFERENT PATHWAYS · ONE HUMAN FOUNDATION
+  heading: Choose the kind of support that fits the question you are carrying.
   items:
-    - title: "Therapeutic Work"
-      text: "For emotional distress, difficult experiences and recurring patterns. A confidential space to explore thoughts, emotions and experiences through appropriate therapeutic approaches."
-    - title: "Transformational Coaching"
-      text: "For growth, possibility, decisions, transition, confidence, identity and direction. Explore the patterns and assumptions that may be influencing the goals you are pursuing."
-    - title: "Individual Sessions"
-      text: "One-to-one work shaped around your context, needs and pace. The approach is responsive rather than built around a fixed sequence of sessions."
-    - title: "Group Experiences"
-      text: "Facilitated reflection, dialogue and experiential learning around themes such as self-awareness, emotional wellbeing, overthinking, relationships, resilience and conscious living."
+    - title: Therapeutic Work
+      text: >-
+        For emotional distress, difficult experiences and recurring patterns. A
+        confidential space to explore thoughts, emotions and experiences through
+        appropriate therapeutic approaches.
+    - title: Transformational Coaching
+      text: >-
+        For growth, possibility, decisions, transition, confidence, identity and
+        direction. Explore the patterns and assumptions that may be influencing
+        the goals you are pursuing.
+    - title: Individual Sessions
+      text: >-
+        One-to-one work shaped around your context, needs and pace. The approach
+        is responsive rather than built around a fixed sequence of sessions.
+    - title: Group Experiences
+      text: >-
+        Facilitated reflection, dialogue and experiential learning around themes
+        such as self-awareness, emotional wellbeing, overthinking,
+        relationships, resilience and conscious living.
 lens:
-  label: "THE WITHN LENS"
-  heading: "Awareness is not the finish line. It is a different place to begin."
-  text: "Witness. Insight. Transform. Harmonise. Navigate.\n\nThe WITHN framework offers a way to examine what is happening beneath a pattern and how understanding might translate into a different response. It can inform reflection and development, while remaining distinct from the therapeutic or coaching methods used in practice.\n\nThe aim is greater agency and understanding—not dependency, and not the promise that difficult emotions will disappear."
-  button: "Explore the framework"
+  label: THE WITHN LENS
+  heading: |-
+    Awareness is not the finish line. 
+    *It is a different place to begin.*
+  text: >-
+    Witness. Insight. Transform. Harmonise. Navigate.
+
+
+    The WITHN™ framework offers a way to examine what is happening beneath a
+    pattern and how understanding might translate into a different response. It
+    can inform reflection and development, while remaining distinct from the
+    therapeutic or coaching methods used in practice.
+
+
+    The aim is greater agency and understanding - not dependency, and not the
+    promise that difficult emotions will disappear.
+  button: Explore the framework
 book:
-  picture: "/assets/uploads/bhavish-book.webp"
-  picture_text: "Bhavish Ahuja with his book Becoming The Answer"
-  label: "A RELATED INQUIRY"
-  heading: "Becoming The Answer"
+  picture: /assets/uploads/bhavish-book.webp
+  picture_text: Bhavish Ahuja with his book Becoming The Answer
+  label: A RELATED INQUIRY
+  heading: Becoming The Answer
   small_text: "Sacred Wiring: Where Science, Spirituality, and Soul Speak as One."
-  text: "The book explores the meeting points between inner experience, human behaviour, science and contemplative inquiry. It extends the questions that inform this work."
-  button: "Enquire about the book"
+  text: >-
+    The book explores the meeting points between inner experience, human
+    behaviour, science and contemplative inquiry. It extends the questions that
+    inform this work.
+  button: Enquire about the book
 faq:
-  label: "QUESTIONS BEFORE BEGINNING"
-  heading: "What you may want to know."
+  label: QUESTIONS BEFORE BEGINNING
+  heading: What you may want to know.
   questions:
-    - question: "How do I know whether I need therapy or coaching?"
-      answer: "Therapy may be more appropriate when you are dealing with emotional distress, difficult experiences or recurring patterns. Coaching is generally oriented towards growth, goals, decisions and transitions. The initial conversation can help clarify which pathway may be suitable."
-    - question: "Are sessions confidential?"
-      answer: "Sessions are treated with care and confidentiality, subject to applicable legal, ethical and safety obligations. Specific boundaries can be discussed before beginning."
-    - question: "Are sessions online or in person?"
-      answer: "Availability and format can be discussed during the initial enquiry. Please mention your location and preferred format in the message."
-    - question: "How many sessions will I need?"
-      answer: "There is no universal number. It depends on your context, goals, needs and the approach agreed together. This can be reviewed as the work progresses."
-    - question: "Are group experiences available?"
-      answer: "Group sessions and facilitated experiences are offered around selected themes. Enquire to learn about current or upcoming programmes."
+    - question: How do I know whether I need therapy or coaching?
+      answer: >-
+        Therapy may be more appropriate when you are dealing with emotional
+        distress, difficult experiences or recurring patterns. Coaching is
+        generally oriented towards growth, goals, decisions and transitions. The
+        initial conversation can help clarify which pathway may be suitable.
+    - question: Are sessions confidential?
+      answer: >-
+        Sessions are treated with care and confidentiality, subject to
+        applicable legal, ethical and safety obligations. Specific boundaries
+        can be discussed before beginning.
+    - question: Are sessions online or in person?
+      answer: >-
+        Availability and format can be discussed during the initial enquiry.
+        Please mention your location and preferred format in the message.
+    - question: How many sessions will I need?
+      answer: >-
+        There is no universal number. It depends on your context, goals, needs
+        and the approach agreed together. This can be reviewed as the work
+        progresses.
+    - question: Are group experiences available?
+      answer: >-
+        Group sessions and facilitated experiences are offered around selected
+        themes. Enquire to learn about current or upcoming programmes.
 next_step:
-  label: "A CONVERSATION, NOT A COMMITMENT"
-  heading: "Begin with\n*what is here.*"
-  text: "Share a little about what brings you here. We can explore whether individual or group work is the right next step."
-  button: "Begin a conversation"
+  label: A CONVERSATION, NOT A COMMITMENT
+  heading: |-
+    Begin with
+    *what is here.*
+  text: >-
+    Share a little about what brings you here. We can explore whether individual
+    or group work is the right next step.
+  button: Begin a conversation
 location:
-  section_label: "WORKING TOGETHER"
-  heading: "Based around Delhi NCR.\n*Available online across locations.*"
-  text: "Individual work with Bhavish Ahuja can be explored by people in Gurugram, Delhi, Noida and the wider NCR region, as well as by suitable clients internationally through online sessions. The format, scope and suitability of the work are discussed before proceeding.\n\nTherapeutic support and coaching are distinct forms of work. The appropriate pathway depends on your needs, the nature of the concern and the professional scope of practice."
+  section_label: WORKING TOGETHER
+  heading: |-
+    Based around Delhi NCR.
+    *Available online across locations.*
+  text: >-
+    Individual work with Bhavish Ahuja can be explored by people in Gurugram,
+    Delhi, Noida and the wider NCR region, as well as by suitable clients
+    internationally through online sessions. The format, scope and suitability
+    of the work are discussed before proceeding.
+
+
+    Therapeutic support and coaching are distinct forms of work. The appropriate
+    pathway depends on your needs, the nature of the concern and the
+    professional scope of practice.
