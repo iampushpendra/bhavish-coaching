@@ -1,75 +1,136 @@
 seo:
-  title: "Corporate Training & Leadership Development | Delhi NCR & India"
-  description: "Leadership development, corporate training, executive coaching and organisational learning with Bhavish Ahuja and WITHN Advisory. Available across Delhi NCR and for organisations internationally."
+  title: Corporate Training & Leadership Development | Delhi NCR & India
+  description: >-
+    Leadership development, corporate training, executive coaching and
+    organizational learning with Bhavish Ahuja and WITHN™ Advisory. Available
+    across Delhi NCR and for organizations internationally.
 hero:
-  label: "FOR ORGANISATIONS & LEADERS"
-  heading: "Human challenges\n*become business challenges.*"
-  intro: "Strategy may define where an organisation wants to go. The people within it determine how it gets there. We work with the human dynamics that shape leadership, culture, decision-making and performance."
-  button: "Discuss an organisational challenge"
-  button_2: "Understand the WITHN framework"
+  label: FOR ORGANIZATIONS & LEADERS
+  heading: |-
+    Human challenges
+    *become business challenges.*
+  intro: >-
+    Strategy may define where an organisation wants to go. The people within it
+    determine how it gets there. We work with the human dynamics that shape
+    leadership, culture, decision-making and performance.
+  button: Discuss an organizational challenge
+  button_2: Understand the WITHN™ framework
 human_side:
-  label: "THE HUMAN SIDE OF PERFORMANCE"
-  heading: "Organisations don't perform. People within them do."
-  text: "Leadership capability, trust, communication, accountability and adaptability are not peripheral to business performance. They shape how strategy is interpreted, how decisions are made and how people respond when conditions change.\n\nYet development efforts can remain focused on visible behaviours without examining the assumptions, emotional responses and patterns beneath them. Our work starts by understanding the human challenge behind the business challenge."
+  label: THE HUMAN SIDE OF PERFORMANCE
+  heading: Organisations don't perform. People within them do.
+  text: >-
+    Leadership capability, trust, communication, accountability and adaptability
+    are not peripheral to business performance. They shape how strategy is
+    interpreted, how decisions are made and how people respond when conditions
+    change.
+
+
+    Yet development efforts can remain focused on visible behaviours without
+    examining the assumptions, emotional responses and patterns beneath them.
+    Our work starts by understanding the human challenge behind the business
+    challenge.
 areas:
-  label: "AREAS OF ADVISORY & PRACTICE"
-  heading: "Designed around the challenge—not a catalogue of programmes."
+  label: AREAS OF ADVISORY & PRACTICE
+  heading: Designed around the challenge—not a catalogue of programmes.
   items:
-    - title: "Leadership Development"
-      text: "Self-awareness, emotional intelligence, leadership presence, decision-making, communication, conflict navigation, resilience and influence."
-    - title: "Organisational Learning"
-      text: "Leadership journeys, workshops, masterclasses, executive offsites, team interventions, facilitated conversations and keynotes."
-    - title: "Executive Development"
-      text: "Confidential developmental work with senior leaders to strengthen perspective, self-regulation, decision quality and effectiveness."
-    - title: "Culture & Human Dynamics"
-      text: "Exploring the patterns that influence trust, collaboration, communication, accountability and the lived experience of organisational culture."
-    - title: "Change & Transformation"
-      text: "Working with the human experience of uncertainty, resistance, identity, adaptation and the demands of organisational change."
-    - title: "Speaking & Thought Leadership"
-      text: "Keynotes and facilitated conversations on human behaviour, emotional architecture, conscious leadership and the inner dimensions of performance."
+    - title: Leadership Development
+      text: >-
+        Self-awareness, emotional intelligence, leadership presence,
+        decision-making, communication, conflict navigation, resilience and
+        influence.
+    - title: Organisational Learning
+      text: >-
+        Leadership journeys, workshops, masterclasses, executive offsites, team
+        interventions, facilitated conversations and keynotes.
+    - title: Executive Development
+      text: >-
+        Confidential developmental work with senior leaders to strengthen
+        perspective, self-regulation, decision quality and effectiveness.
+    - title: Culture & Human Dynamics
+      text: >-
+        Exploring the patterns that influence trust, collaboration,
+        communication, accountability and the lived experience of organisational
+        culture.
+    - title: Change & Transformation
+      text: >-
+        Working with the human experience of uncertainty, resistance, identity,
+        adaptation and the demands of organisational change.
+    - title: Speaking & Thought Leadership
+      text: >-
+        Keynotes and facilitated conversations on human behaviour, emotional
+        architecture, conscious leadership and the inner dimensions of
+        performance.
 how:
-  label: "HOW WE WORK"
-  heading: "Understand first. Design second."
+  label: HOW WE WORK
+  heading: Understand first. Design second.
   steps:
     - mark: "01"
-      title: "Understand"
-      text: "Clarify the context, desired outcomes and lived challenge."
+      title: Understand
+      text: Clarify the context, desired outcomes and lived challenge.
     - mark: "02"
-      title: "Diagnose"
-      text: "Explore the human patterns and capability gaps involved."
+      title: Diagnose
+      text: Explore the human patterns and capability gaps involved.
     - mark: "03"
-      title: "Design"
-      text: "Shape an intervention suited to the people and context."
+      title: Design
+      text: Shape an intervention suited to the people and context.
     - mark: "04"
-      title: "Engage"
-      text: "Facilitate learning, reflection, practice and dialogue."
+      title: Engage
+      text: Facilitate learning, reflection, practice and dialogue.
     - mark: "05"
-      title: "Integrate"
-      text: "Connect insight to everyday leadership and work."
-  note: "The format may be advisory, consulting, coaching, facilitation, a learning journey or a combination. No programme for programme's sake."
+      title: Integrate
+      text: Connect insight to everyday leadership and work.
+  note: >-
+    The format may be advisory, consulting, coaching, facilitation, a learning
+    journey or a combination. No programme for programme's sake.
 change:
-  label: "WHAT CAN CHANGE?"
-  heading: "Human capability with practical organisational relevance."
-  text: "Engagements can be designed around outcomes such as leadership effectiveness, decision quality, communication and collaboration, trust and accountability, resilience, adaptability and sustainable performance.\n\nMeasures and indicators are agreed in context before an engagement. We do not promise universal percentage improvements; meaningful evaluation depends on the challenge, baseline and organisational conditions."
-  label_2: "START WITH THE REAL QUESTION"
-  heading_2: "What is the human challenge behind your business challenge?"
-  text_2: "Tell us what is happening in your organisation. The first conversation is about understanding the context—not selling a pre-packaged programme."
-  button: "Begin an organisational conversation"
+  label: WHAT CAN CHANGE?
+  heading: Human capability with practical organisational relevance.
+  text: >-
+    Engagements can be designed around outcomes such as leadership
+    effectiveness, decision quality, communication and collaboration, trust and
+    accountability, resilience, adaptability and sustainable performance.
+
+
+    Measures and indicators are agreed in context before an engagement. We do
+    not promise universal percentage improvements; meaningful evaluation depends
+    on the challenge, baseline and organisational conditions.
+  label_2: START WITH THE REAL QUESTION
+  heading_2: What is the human challenge behind your business challenge?
+  text_2: >-
+    Tell us what is happening in your organisation. The first conversation is
+    about understanding the context—not selling a pre-packaged programme.
+  button: Begin an organisational conversation
 faq:
-  label: "QUESTIONS ORGANISATIONS OFTEN ASK"
-  heading: "A few practical details."
+  label: QUESTIONS ORGANISATIONS OFTEN ASK
+  heading: A few practical details.
   questions:
-    - question: "Is this standard off-the-shelf training?"
-      answer: "No. The work begins with the organisational context and desired outcomes. The resulting design may include learning, advisory, coaching, facilitation or a combination."
-    - question: "Can programmes be customised for our leadership levels?"
-      answer: "Yes. The design can reflect the organisation's context, audience, capability priorities and existing development architecture."
-    - question: "Who can participate?"
-      answer: "Engagements can be designed for senior leaders, managers, emerging leaders, intact teams or cross-functional groups."
-    - question: "How do you measure impact?"
-      answer: "Measures are agreed before the engagement and may include participant feedback, observed application, leadership indicators or relevant organisational measures. The right approach depends on the intervention."
-    - question: "Can this complement our existing frameworks?"
-      answer: "Yes. WITHN can be used as an integrative lens alongside existing leadership, learning and organisational development approaches."
+    - question: Is this standard off-the-shelf training?
+      answer: >-
+        No. The work begins with the organisational context and desired
+        outcomes. The resulting design may include learning, advisory, coaching,
+        facilitation or a combination.
+    - question: Can programmes be customised for our leadership levels?
+      answer: >-
+        Yes. The design can reflect the organisation's context, audience,
+        capability priorities and existing development architecture.
+    - question: Who can participate?
+      answer: >-
+        Engagements can be designed for senior leaders, managers, emerging
+        leaders, intact teams or cross-functional groups.
+    - question: How do you measure impact?
+      answer: >-
+        Measures are agreed before the engagement and may include participant
+        feedback, observed application, leadership indicators or relevant
+        organisational measures. The right approach depends on the intervention.
+    - question: Can this complement our existing frameworks?
+      answer: >-
+        Yes. WITHN can be used as an integrative lens alongside existing
+        leadership, learning and organisational development approaches.
 location:
-  section_label: "LOCATION & REACH"
-  heading: "Leadership development across Delhi NCR and beyond."
-  text: "WITHN Advisory is available for corporate training, leadership development, executive learning, workshops and speaking engagements in Gurugram, Delhi, Noida and across India. Selected programmes and advisory engagements can also be delivered online or internationally."
+  section_label: LOCATION & REACH
+  heading: Leadership development across Delhi NCR and beyond.
+  text: >-
+    WITHN Advisory is available for corporate training, leadership development,
+    executive learning, workshops and speaking engagements in Gurugram, Delhi,
+    Noida and across India. Selected programmes and advisory engagements can
+    also be delivered online or internationally.
