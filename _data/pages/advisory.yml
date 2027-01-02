@@ -17,7 +17,9 @@ hero:
   button_2: Understand the WITHN™ framework
 human_side:
   label: THE HUMAN SIDE OF PERFORMANCE
-  heading: Organisations don't perform. People within them do.
+  heading: |-
+    Organizations don't perform. 
+    People within them do.
   text: >-
     Leadership capability, trust, communication, accountability and adaptability
     are not peripheral to business performance. They shape how strategy is
@@ -31,7 +33,7 @@ human_side:
     challenge.
 areas:
   label: AREAS OF ADVISORY & PRACTICE
-  heading: Designed around the challenge—not a catalogue of programmes.
+  heading: Designed around the challenge - not a catalogue of programs.
   items:
     - title: Leadership Development
       text: >-
@@ -62,7 +64,9 @@ areas:
         performance.
 how:
   label: HOW WE WORK
-  heading: Understand first. Design second.
+  heading: |-
+    Understand first. 
+    Design second.
   steps:
     - mark: "01"
       title: Understand
@@ -81,10 +85,10 @@ how:
       text: Connect insight to everyday leadership and work.
   note: >-
     The format may be advisory, consulting, coaching, facilitation, a learning
-    journey or a combination. No programme for programme's sake.
+    journey or a combination. No program for program's sake.
 change:
   label: WHAT CAN CHANGE?
-  heading: Human capability with practical organisational relevance.
+  heading: Human capability with practical organizational relevance.
   text: >-
     Engagements can be designed around outcomes such as leadership
     effectiveness, decision quality, communication and collaboration, trust and
@@ -93,15 +97,15 @@ change:
 
     Measures and indicators are agreed in context before an engagement. We do
     not promise universal percentage improvements; meaningful evaluation depends
-    on the challenge, baseline and organisational conditions.
+    on the challenge, baseline and organizational conditions.
   label_2: START WITH THE REAL QUESTION
   heading_2: What is the human challenge behind your business challenge?
   text_2: >-
-    Tell us what is happening in your organisation. The first conversation is
-    about understanding the context—not selling a pre-packaged programme.
-  button: Begin an organisational conversation
+    Tell us what is happening in your organization. The first conversation is
+    about understanding the context - not selling a pre-packaged program.
+  button: Begin an organizational conversation
 faq:
-  label: QUESTIONS ORGANISATIONS OFTEN ASK
+  label: QUESTIONS ORGANIZATIONS OFTEN ASK
   heading: A few practical details.
   questions:
     - question: Is this standard off-the-shelf training?
@@ -109,7 +113,7 @@ faq:
         No. The work begins with the organisational context and desired
         outcomes. The resulting design may include learning, advisory, coaching,
         facilitation or a combination.
-    - question: Can programmes be customised for our leadership levels?
+    - question: Can programs be customized for our leadership levels?
       answer: >-
         Yes. The design can reflect the organisation's context, audience,
         capability priorities and existing development architecture.
@@ -124,13 +128,13 @@ faq:
         organisational measures. The right approach depends on the intervention.
     - question: Can this complement our existing frameworks?
       answer: >-
-        Yes. WITHN can be used as an integrative lens alongside existing
-        leadership, learning and organisational development approaches.
+        Yes. WITHN™ can be used as an integrative lens alongside existing
+        leadership, learning and organizational development approaches.
 location:
   section_label: LOCATION & REACH
   heading: Leadership development across Delhi NCR and beyond.
   text: >-
-    WITHN Advisory is available for corporate training, leadership development,
+    WITHN™ Advisory is available for corporate training, leadership development,
     executive learning, workshops and speaking engagements in Gurugram, Delhi,
-    Noida and across India. Selected programmes and advisory engagements can
-    also be delivered online or internationally.
+    Noida and across India. Selected programs and advisory engagements can also
+    be delivered online or internationally.
