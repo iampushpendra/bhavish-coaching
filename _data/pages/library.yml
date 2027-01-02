@@ -15,17 +15,12 @@ hero:
 posts:
   label: EXPLORE BY LENS
 more:
-  label: MORE THAN ARTICLES
-  heading: A library that can grow with the inquiry.
+  label: This is beyond repository of articles.
+  heading: A library that grows with the inquiry.
   text: >-
-    Over time, this space can bring together long-form essays, research
-    translations, original frameworks, visual thinking, stories, case studies,
-    reading collections and downloadable resources.
-
-
-    Research summaries should distinguish findings from interpretation and
-    practical application. Case studies should be published only with
-    appropriate permission and anonymisation.
+    This space brings together long-form essays, research translations, original
+    frameworks, visual thinking, stories, case studies, reading collections and
+    downloadable resources.
 newsletter:
   label: A THOUGHTFUL NOTE, EVERY SUNDAY
   heading: |-
