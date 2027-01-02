@@ -57,7 +57,7 @@ work:
     *Different contexts.*
   text: >-
     Human challenges rarely sit inside neat categories. The work meets people
-    and organisations where they are—and begins by understanding what is
+    and organizations where they are - and begins by understanding what is
     actually happening.
   cards:
     - title: Leadership Advisory
@@ -117,10 +117,8 @@ framework:
     Most development focuses on what people should do. WITHN begins
     deeper—exploring the inner conditions that influence what people actually
     do, especially under pressure.
-  button: Explore the WITHN Framework
-  side_note: |-
-    WITNESS · INSIGHT · TRANSFORM
-    HARMONISE · NAVIGATE
+  button: Explore the WITHN™ Framework
+  side_note: WITNESS · INSIGHT · TRANSFORM . HARMONISE · NAVIGATE
 audience:
   section_label: 04 / WHO THIS IS FOR
   label: A SHARED HUMAN FOUNDATION
