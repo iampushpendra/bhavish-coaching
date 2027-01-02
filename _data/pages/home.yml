@@ -41,7 +41,7 @@ principle:
     Behaviour is visible.
     *Its architecture is not.*
   text: >-
-    Every meaningful transformation begins with *a shift in understanding*.
+    Every meaningful transformation begins with ***a shift in understanding***.
     Perception influences interpretation. Interpretation shapes emotion. And the
     patterns beneath these processes influence the choices we make.
 
@@ -127,7 +127,7 @@ audience:
     *Shared inner lives.*
   small_text: The context may change. The human being at the centre of it does not.
   cards:
-    - title: Organisations
+    - title: Organizations
       text: Healthier cultures, stronger teams and better decisions.
       link: /advisory.html
     - title: Leaders
